@@ -19,7 +19,7 @@ runs:
       uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
       with:
         # Kept in step with the devbox image by the "uv" Renovate group (renovate.json)
-        version: "0.13.12"
+        version: "0.13.13"
         python-version: ${{ inputs.python-version }}
         activate-environment: "true"
 
