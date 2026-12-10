@@ -7,7 +7,7 @@ runs:
       uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
       with:
         # Kept in step with the devbox image by the "uv" Renovate group (renovate.json)
-        version: "0.13.13"
+        version: "0.13.14"
 
     - name: "Build wheel"
       # Builds in an isolated environment using the backend pinned in [build-system]
